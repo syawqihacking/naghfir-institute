@@ -277,6 +277,12 @@ section[id] {
   max-width: 46ch;
 }
 
+@media (max-width: 1023px) {
+  .section-head .section-head-side {
+    margin-top: 18px;
+  }
+}
+
 @media (min-width: 1024px) {
   .section-head.split {
     display: grid;
